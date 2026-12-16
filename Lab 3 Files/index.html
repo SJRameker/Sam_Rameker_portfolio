@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width">
+            <title></title>
+
+        <!--custom stylesheet-->
+        <link rel="stylesheet" href="css/style.css">
+        <!--external stylesheets-->
+        <link rel="stylesheet" href="lib/scrollmap.css">
+
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet"> 
+
+    </head>
+
+    <body>
+        <div class="content">
+             <!--title block, background image is title image-->
+            <div class="row" style="background-image:url(assets/Madison_cover.png); background-size:contain; background-repeat: no-repeat;">
+                <div class="center title">
+                    <!--title text-->
+                    <h1>Earth 42</h1>
+                    <!--subtitle or author-->
+                    <p class="author">Sam Rameker</p>
+                </div>
+            </div>
+            <!--text content block-->
+            <div class="row">
+                <div class="center">
+                    <h2>Spider-Man: Across the Spider-Verse.</h2>
+                </div>
+            <!--side by side text and image-->
+                <div class="left">
+                    <img class="fit" src="assets/inspiration_board.png">
+                </div>
+                <div class="right">
+                    <p class="vert-center"; style=color:#e5e5e5 >The map utilizes many darker blues and purples with green accents, and warmer oranges and yellows to stand out. Colors tend to flow together, and contain a smooth but almost dripping texture.</p>
+                </div>
+            </div>
+            <div class="row">
+                <div class="center">
+                    <h2>Spec-Sheet</h2>
+                    <p style=color:#e5e5e5 >The map focused on the blending of blues and purples to build the background, with arm highlights to draw focus. The texture provided a fluid and dripping style whith a certain streakiness. Overall, the lines were largely blurred and often dashed to allow them to blend further, and the text utilized a bold but still rounded design to blend grafitti and comic styles. </p>
+                </div>
+                <div class="center">
+                    <object data="assets/final_spec.pdf" type="application/pdf" width="100%" height="500px">
+                         <p>Spec-Sheet: <a href="assets/final_spec.pdf">Download.</a></p>
+                    </object>
+                </div>
+            </div>
+        
+            <!--background images with text scrolling over them (sidecar)-->
+            <div class="scroll-container">    
+                <!--background images-->
+                <div class="background-item">
+                    <img src="assets/Chicago.png" data-slide="1" class="fill">
+                    <img src="assets/Denver.png" data-slide="2" class="fill hidden">
+                    <img src="assets/New Orleans.png" data-slide="3" class="fill hidden">
+                    <img src="assets/United States.jpeg" data-slide="4" class="fill hidden">
+                </div>
+                <!--foreground text blocks-->
+                <div class="foreground-item">
+                    <div class="row">
+                        <div class="center background-transparent rounded">
+                            <p class="no-margin">The roads blurred lines help to accent the blues and purples while maintaining a blended texture, while the solid orange borders offer some warm pop.</p>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="center background-transparent rounded">
+                            <p class="no-margin">The hillshade offers contrasting highlighted areas with warmer yellows and greens, and still offers a fluid feel with irreguar shapes a subtle color shifts.</p>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="center background-transparent rounded">
+                            <p class="no-margin">The bold and flowing text highlights the graffiti and comic book style as it creates a more in your face, almost dripping appearance.</p>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="center background-transparent rounded">
+                            <p class="no-margin">The blending of various deep purples and blues for lancover, sets a base of fluidity and almost dripping styles.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            
+            <div class="row"></div>
+            <div class="row"></div>
+
+            <div class="row">
+                <div class="center-wide">
+                    <!-- Slideshow container -->
+                     <h2>Zoom Levels</h2>
+                     <p>Zooming within the map depicts the subtle flow in color, and highlights the increase in detail providing more vibrant contrast.</p>
+                    <div class="slideshow-container">
+                        <!--slideshow content goes here-->
+                        <div class="slide">
+                            <img src="assets/Zoom1.png">
+                            <p class="caption">A zoomed-out view of Earth 42 highlights the blending blues and purples with brighter highlights mixed in.</p>
+                        </div>
+                        <div class="slide">
+                            <img src="assets/Zoom2.png">
+                            <p class="caption">A mid-scale view of Asia brings some of the highlights into focus, allowing for features to pop.</p>
+                        </div>
+                        <div class="slide">
+                            <img src="assets/Zoom3.png">
+                            <p class="caption">A large-scale view of Northern India and the Himalayas highlights the blende and fluid textures.</p>
+                        </div>
+                        <div class="slide">
+                            <img src="assets/Zoom4.png">
+                            <p class="caption">A close-up view of Delhi, India creates a bright contrast to the purples and blues, drawing focus.</p>
+                        </div>
+                        <!-- Next and previous buttons -->
+                        <a class="prev">&#10094;</a>
+                        <a class="next">&#10095;</a>
+
+                        <!-- The dots/circles -->
+                        <div class="slideshow-dots">
+                            <span class="dot" id="1"></span>
+                            <span class="dot" id="2"></span>
+                            <span class="dot" id="3"></span>
+                            <span class="dot" id="4"></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="row">
+                <div class="center-wide">
+                    <iframe class="fit" src="https://api.mapbox.com/styles/v1/srameker/cmw5arri601xr01qs70tp6lhp.html?title=view&access_token=pk.eyJ1Ijoic3JhbWVrZXIiLCJhIjoiY213NTh4ejZvMDV4MDJ6b2szaXFrc2pzNyJ9.hdayQitncPHNuV2Lcz3mIg&zoomwheel=true&fresh=true#1.47/21.3/9.1"></iframe>
+                </div>
+            </div>
+
+            <!--credits-->
+            <div class="row no-margin">
+                <div class="center">
+                    <div class="credits">
+                        <p><b>Credits:</b></p>
+                        <p>Map created with Mapbox Studio</p>
+                        <p>Data from openstreetmap</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+        <!--external scripts-->
+        <script type="text/javascript" src="lib/scrollmap.js"></script>
+    </body>
+</html>
